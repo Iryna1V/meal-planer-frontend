@@ -1,16 +1,54 @@
-# React + Vite
+# About Your Meal Planer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Your Meal Planer it is simple Fullstack aplication, which allows users: create a meal , update a meal, delete a meal.
+This application helps you plan your meals easy and efficiently 
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<img width="2163" height="1340" alt="Rectangle (16)" src="https://github.com/user-attachments/assets/1f1c5e6d-0e2d-466e-9184-d5f34db364b2" />
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Functionalities:
+- The app is built with advanced React concepts and hooks implementation.
+- MongoDB for database, Express and Node for backend.
+- Simple user interface.
+- Responsive design.
+  
+# Tech stack:
+- React 19.0
+- MongoDB
+- Node.js
+- Express.js
+- CSS
+  
+# Run the application:
+Install dependencies:
 
-## Expanding the ESLint configuration
+npm install
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+npm i express nodemon
+
+npm i mongoose 
+
+npm i cors
+
+install 'axios' 
+
+set up a MongoDB database
+
+for testing API using Postman 
+
+Start the development server:
+
+npm run dev
+
+Then open http://localhost:4000 to view it in your browser.
+
+# Build for production:
+To create an optimized production build, run:
+
+npm run build
+
+The build will be generated in the 'dist' (or 'build') folder ready for deployment.
+
+# Demo:
+Here you can see the demo version of Your Meal Planer web aplication: [Your meal planer](https://your-meal-planer.netlify.app/).
